@@ -1,6 +1,6 @@
 ---
 name: landing-page-conversion-review
-description: "Mental model for structured thinking: Landing Page Conversion Design & Review"
+description: "Designs or reviews a landing page for 1 conversion goal, with 11 checks: 1 goal, a first screen that says what it is and who it is for within 5 seconds, the call to action, section order, the real product shown, specific proof, objections, distractions, phone speed, clear copy, and a test plan. Use when the user asks to design, write, audit, critique or improve a landing page, homepage, sales page or sign-up page, or asks why a page does not convert."
 ---
 
 # Landing Page Conversion Design & Review

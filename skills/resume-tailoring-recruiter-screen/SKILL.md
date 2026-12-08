@@ -1,6 +1,6 @@
 ---
 name: resume-tailoring-recruiter-screen
-description: "Mental model for structured thinking: Tailoring a Resume to Pass the 30-Second Recruiter Screen"
+description: "Tailors a resume to 1 job posting so it passes a 30-second recruiter screen, with 10 checks: the posting's ranked must-haves, honest gaps, a top third that says why this person, results instead of duties, credible numbers, the posting's own wording, cuts, a coherent career story, applicant tracking software parsing, and a final cold read. Use when the user asks to tailor, rewrite, improve or review a resume or CV for a specific job."
 ---
 
 # Tailoring a Resume to Pass the 30-Second Recruiter Screen

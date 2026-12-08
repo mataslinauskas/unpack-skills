@@ -1,6 +1,6 @@
 ---
 name: self-serve-ui-design-review
-description: "Mental model for structured thinking: Designing UIs People Can Finish Unaided"
+description: "Designs or reviews a user interface so people can finish its main task without help, with 11 checks: the goal and main flow, 1 primary action per screen, visual hierarchy, 1 system for spacing, type and color, controls that look clickable, feedback, empty, loading and error states, accessibility, and unassisted user tests. Use when the user asks to design, critique or improve a UI, UX, app screen, wireframe, prototype or onboarding flow for usability."
 ---
 
 # Designing UIs People Can Finish Unaided

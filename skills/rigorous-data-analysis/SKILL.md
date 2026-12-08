@@ -1,6 +1,6 @@
 ---
 name: rigorous-data-analysis
-description: "Mental model for structured thinking: Rigorous Data Analysis from Question to Decision"
+description: "Runs or reviews a data analysis from the business question to the decision, with 11 checks: the question and the decision it changes, where the data came from, whether it fits, quality checks, documented cleaning, the right method, reproducible numbers, alternative explanations, effect size and uncertainty, 1 clear chart, and an audit trail. Use when the user asks to analyze a dataset, check an analysis, interpret results or metrics, or turn data into a recommendation."
 ---
 
 # Rigorous Data Analysis from Question to Decision

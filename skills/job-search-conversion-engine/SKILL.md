@@ -1,6 +1,6 @@
 ---
 name: job-search-conversion-engine
-description: "Mental model for structured thinking: Running a Job Search That Turns Applications Into Interviews"
+description: "Runs a job search as a measured funnel that turns applications into interviews, with 10 checks: a narrow target, a story that matches it, weekly quotas, sourcing beyond job boards, a contact inside each priority company, 1 tracker, timed follow-ups, conversion rates by stage and channel, and moving effort to what the data shows. Use when the user is job hunting and asks for a job search plan or strategy, or asks why applications get no replies or interviews."
 ---
 
 # Job Search Conversion Engine

@@ -1,6 +1,6 @@
 ---
 name: humanize-ai-text
-description: "Mental model for structured thinking: Editing Text to Sound Human, Not Machine-Written"
+description: "Edits text so it reads as written by a person while keeping the writer's meaning and voice, with 10 checks: the writer's voice, each paragraph's claim, a machine-sounding opening, stock phrases, vague claims, sentence rhythm, formulaic structures, neat wrap-ups, and texture. Use when the user asks to humanize AI-written text, remove AI phrasing, make a draft sound natural or less like ChatGPT, or check writing for AI tells."
 ---
 
 # Editing Text to Sound Human, Not Machine-Written

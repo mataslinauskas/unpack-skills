@@ -1,6 +1,6 @@
 ---
 name: cover-letter-hiring-manager
-description: "Mental model for structured thinking: Writing a Cover Letter Hiring Managers Read to the End"
+description: "Writes or reviews a cover letter for 1 job posting with the 10 checks a hiring manager applies: the posting's real needs, a first line that says why the candidate fits, 2-3 quantified results, the company's situation, a human voice, under 300 words, and a clear next step. Use when the user asks to write, rewrite, tailor, improve or check a cover letter or application letter for a specific job."
 ---
 
 # Writing a Cover Letter Hiring Managers Read to the End

@@ -1,6 +1,6 @@
 ---
 name: decision-driven-presentations
-description: "Mental model for structured thinking: Building Decision-Driven Presentations"
+description: "Builds or reviews a presentation around the 1 decision the audience must make, with 10 checks: who is in the room, the ask in 1 sentence, the main message in the first minute, headlines that tell the story on their own, 1 point per slide, evidence, objections handled, and rehearsal. Use when the user asks to plan, outline, write, restructure or review a slide deck, pitch, board update or presentation that needs a decision or an approval."
 ---
 
 # Building Decision-Driven Presentations

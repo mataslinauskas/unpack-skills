@@ -1,6 +1,6 @@
 ---
 name: interview-prep-scorecard
-description: "Mental model for structured thinking: Preparing a Candidate for One Specific Interview"
+description: "Prepares a candidate for 1 specific job interview with 10 checks: what the role is scored on, what each interviewer assesses, 6-8 stories with measured results, follow-up probes, weak spots and hard questions, the opening pitch, research, questions to ask, a scored mock interview, and logistics. Use when the user has an upcoming job interview and asks to prepare, practice answers, build STAR stories or plan questions to ask."
 ---
 
 # Preparing a Candidate for One Specific Interview

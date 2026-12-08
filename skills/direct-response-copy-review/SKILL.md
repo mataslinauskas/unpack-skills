@@ -1,6 +1,6 @@
 ---
 name: direct-response-copy-review
-description: "Mental model for structured thinking: Direct-Response Copywriting"
+description: "Writes or reviews sales copy that has to get 1 action, with 11 checks: 1 reader and their state, 1 action, an opening that leads with the outcome, a concrete offer, provable claims, why it works, objections answered, a clear call to action, and a test plan. Use when the user asks to write, edit, critique or improve sales copy, a sales page, an ad, a marketing email, a headline or a call to action."
 ---
 
 # Direct-Response Copywriting

@@ -1,6 +1,6 @@
 ---
 name: market-research-before-building
-description: "Mental model for structured thinking: Market Research Before Building or Investing"
+description: "Tests whether a product or business idea has a real market before building or investing, with 11 checks: a reachable customer, a specific recurring problem, a bottom-up market size, today's solutions and their cost, prices, competitors, a wedge, demand shown by behavior, a channel, timing, and the assumptions that would kill the idea. Use when the user asks to validate a startup or product idea, size a market, research competitors, or decide whether to build or invest."
 ---
 
 # Market Research Before Building or Investing
