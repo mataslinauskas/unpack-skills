@@ -1,6 +1,6 @@
 # Unpack skills
 
-6 skills for Claude Code, Cursor, Codex and other tools that read `SKILL.md` files. Each skill is a short list of questions an expert asks about a task. The assistant works through the questions in order on the material you give it.
+11 skills for Claude Code, Cursor, Codex and other tools that read `SKILL.md` files. Each skill is a short list of questions an expert asks about a task. The assistant works through the questions in order on the material you give it.
 
 Every skill was generated with [Unpack](https://www.useunpack.com/) from an expert persona and a task. Each one has a guide that explains every question with a worked example.
 
@@ -42,9 +42,39 @@ Every skill was generated with [Unpack](https://www.useunpack.com/) from an expe
 - Persona it was generated from: A market analyst who has sized and assessed 300 markets for founders and investors
 - Guide: [Claude skill for market research](https://www.useunpack.com/blog/claude-skill-for-market-research)
 
+### UI/UX design
+
+- Skill: [`self-serve-ui-design-review`](skills/self-serve-ui-design-review/SKILL.md), 11 questions
+- Persona it was generated from: A product designer who has shipped 200 app interfaces and usability-tests every one
+- Guide: [Claude skill for UI/UX design](https://www.useunpack.com/blog/claude-skill-for-ui-ux-design)
+
+### Writing like a human
+
+- Skill: [`humanize-ai-text`](skills/humanize-ai-text/SKILL.md), 10 questions
+- Persona it was generated from: An editor who has edited 10,000 articles and spots machine-written text in the first paragraph
+- Guide: [Claude skill for writing like a human](https://www.useunpack.com/blog/claude-skill-for-writing-like-a-human)
+
+### Job search
+
+- Skill: [`job-search-conversion-engine`](skills/job-search-conversion-engine/SKILL.md), 10 questions
+- Persona it was generated from: A career coach who has guided 2,000 job seekers and tracks which applications lead to interviews
+- Guide: [Claude skill for job search](https://www.useunpack.com/blog/claude-skill-for-job-search)
+
+### Presentations
+
+- Skill: [`decision-driven-presentations`](skills/decision-driven-presentations/SKILL.md), 10 questions
+- Persona it was generated from: A presentation coach who has prepared 1,000 executive and investor decks for high-stakes meetings
+- Guide: [Claude skill for presentations](https://www.useunpack.com/blog/claude-skill-for-presentations)
+
+### Data analysis
+
+- Skill: [`rigorous-data-analysis`](skills/rigorous-data-analysis/SKILL.md), 11 questions
+- Persona it was generated from: A senior data analyst who has run 1,000 analyses and checks every number before anyone acts on it
+- Guide: [Claude skill for data analysis](https://www.useunpack.com/blog/claude-skill-for-data-analysis)
+
 ## Install
 
-With the skills CLI, all 6 at once:
+With the skills CLI, all 11 at once:
 
 ```
 npx skills add mataslinauskas/unpack-skills
