@@ -1,6 +1,6 @@
 ---
 name: market-research-before-building
-description: Mental model for structured thinking: Market Research Before Building or Investing
+description: "Mental model for structured thinking: Market Research Before Building or Investing"
 ---
 
 # Market Research Before Building or Investing

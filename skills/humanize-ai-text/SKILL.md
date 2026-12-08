@@ -1,6 +1,6 @@
 ---
 name: humanize-ai-text
-description: Mental model for structured thinking: Editing Text to Sound Human, Not Machine-Written
+description: "Mental model for structured thinking: Editing Text to Sound Human, Not Machine-Written"
 ---
 
 # Editing Text to Sound Human, Not Machine-Written

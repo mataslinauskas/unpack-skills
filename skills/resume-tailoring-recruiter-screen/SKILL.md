@@ -1,6 +1,6 @@
 ---
 name: resume-tailoring-recruiter-screen
-description: Mental model for structured thinking: Tailoring a Resume to Pass the 30-Second Recruiter Screen
+description: "Mental model for structured thinking: Tailoring a Resume to Pass the 30-Second Recruiter Screen"
 ---
 
 # Tailoring a Resume to Pass the 30-Second Recruiter Screen

@@ -1,6 +1,6 @@
 ---
 name: rigorous-data-analysis
-description: Mental model for structured thinking: Rigorous Data Analysis from Question to Decision
+description: "Mental model for structured thinking: Rigorous Data Analysis from Question to Decision"
 ---
 
 # Rigorous Data Analysis from Question to Decision

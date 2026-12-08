@@ -1,6 +1,6 @@
 ---
 name: job-search-conversion-engine
-description: Mental model for structured thinking: Running a Job Search That Turns Applications Into Interviews
+description: "Mental model for structured thinking: Running a Job Search That Turns Applications Into Interviews"
 ---
 
 # Job Search Conversion Engine

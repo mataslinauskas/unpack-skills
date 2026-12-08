@@ -1,6 +1,6 @@
 ---
 name: self-serve-ui-design-review
-description: Mental model for structured thinking: Designing UIs People Can Finish Unaided
+description: "Mental model for structured thinking: Designing UIs People Can Finish Unaided"
 ---
 
 # Designing UIs People Can Finish Unaided

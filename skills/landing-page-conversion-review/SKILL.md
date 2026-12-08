@@ -1,6 +1,6 @@
 ---
 name: landing-page-conversion-review
-description: Mental model for structured thinking: Landing Page Conversion Design & Review
+description: "Mental model for structured thinking: Landing Page Conversion Design & Review"
 ---
 
 # Landing Page Conversion Design & Review

@@ -1,6 +1,6 @@
 ---
 name: interview-prep-scorecard
-description: Mental model for structured thinking: Preparing a Candidate for One Specific Interview
+description: "Mental model for structured thinking: Preparing a Candidate for One Specific Interview"
 ---
 
 # Preparing a Candidate for One Specific Interview

@@ -1,6 +1,6 @@
 ---
 name: direct-response-copy-review
-description: Mental model for structured thinking: Direct-Response Copywriting
+description: "Mental model for structured thinking: Direct-Response Copywriting"
 ---
 
 # Direct-Response Copywriting

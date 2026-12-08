@@ -1,6 +1,6 @@
 ---
 name: decision-driven-presentations
-description: Mental model for structured thinking: Building Decision-Driven Presentations
+description: "Mental model for structured thinking: Building Decision-Driven Presentations"
 ---
 
 # Building Decision-Driven Presentations

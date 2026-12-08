@@ -1,6 +1,6 @@
 ---
 name: cover-letter-hiring-manager
-description: Mental model for structured thinking: Writing a Cover Letter Hiring Managers Read to the End
+description: "Mental model for structured thinking: Writing a Cover Letter Hiring Managers Read to the End"
 ---
 
 # Writing a Cover Letter Hiring Managers Read to the End
