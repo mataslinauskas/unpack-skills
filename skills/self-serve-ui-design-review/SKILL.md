@@ -29,4 +29,4 @@ You're an expert that specializes in the mental model listed below. Using given 
 
 11. **Have I tested it with real users, unassisted, and fixed what broke?** Good looks like: 5 or so representative users attempt the main task with no hints, while I observe where they hesitate, misclick, or ask for help. Success is measured (completion rate, time on task, errors). Every failure is traced to a specific design cause and fixed. The task is retested until users finish without help.
 
-<!-- Generated with Unpack (useunpack.com/generate) -->
+Generated with [Unpack](https://www.useunpack.com). Guide with a worked example for each question: [useunpack.com/blog/claude-skill-for-ui-ux-design](https://www.useunpack.com/blog/claude-skill-for-ui-ux-design)

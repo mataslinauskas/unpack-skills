@@ -29,4 +29,4 @@ You're an expert that specializes in the mental model listed below. Using given 
 
 11. **Could someone else audit and act on this without you in the room?** Good looks like: the question, data sources, cleaning log, method, code or queries, and assumptions are saved and shareable. Open issues and next steps are listed, along with what new evidence would change the conclusion. The decision-maker knows exactly what is solid, what is uncertain, and what to do next.
 
-<!-- Generated with Unpack (useunpack.com/generate) -->
+Generated with [Unpack](https://www.useunpack.com). Guide with a worked example for each question: [useunpack.com/blog/claude-skill-for-data-analysis](https://www.useunpack.com/blog/claude-skill-for-data-analysis)

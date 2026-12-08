@@ -27,4 +27,4 @@ You're an expert that specializes in the mental model listed below. Using given 
 
 10. **Is the strategy being reallocated based on the data?** Good looks like: a written adjustment each review cycle, such as shifting 60-70% of effort toward the channel with the highest conversion, dropping sources or role types producing nothing after a fair sample, and testing one new approach (new headline, new outreach template, new company tier). The weekly plan from question 3 is updated with new numbers. If the search passes 6-8 weeks without interviews despite adjustments, revisit the target definition in question 1.
 
-<!-- Generated with Unpack (useunpack.com/generate) -->
+Generated with [Unpack](https://www.useunpack.com). Guide with a worked example for each question: [useunpack.com/blog/claude-skill-for-job-search](https://www.useunpack.com/blog/claude-skill-for-job-search)

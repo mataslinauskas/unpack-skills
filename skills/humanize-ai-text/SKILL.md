@@ -27,4 +27,4 @@ You're an expert that specializes in the mental model listed below. Using given 
 
 10. **After editing, does a final read-through pass the 10,000-article test for both meaning and voice?** Compare the edited version with the original paragraph by paragraph: has any fact, stance, or nuance changed? Then read it cold as a skeptical editor: does any sentence still feel generic, over-smooth, or interchangeable with a thousand other texts? Good means meaning is identical, no tells remain in the opening, middle, or close, and every sentence sounds like it belongs to this specific writer. Fix whatever fails and re-check.
 
-<!-- Generated with Unpack (useunpack.com/generate) -->
+Generated with [Unpack](https://www.useunpack.com). Guide with a worked example for each question: [useunpack.com/blog/claude-skill-for-writing-like-a-human](https://www.useunpack.com/blog/claude-skill-for-writing-like-a-human)

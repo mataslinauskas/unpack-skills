@@ -27,4 +27,4 @@ You're an expert that specializes in the mental model listed below. Using given 
 
 10. **Have you rehearsed the flow out loud, with timing, and against the hardest questions?** Run the full presentation aloud at least two or three times, ideally in front of someone who will challenge you. The deck fits within the time limit with buffer left for discussion, because high-stakes meetings often get cut short. Prepare crisp 30-second answers to the ten hardest questions, plus backup slides for the likely deep dives. Make sure transitions between slides are smooth and that you can deliver the opening and the close without notes.
 
-<!-- Generated with Unpack (useunpack.com/generate) -->
+Generated with [Unpack](https://www.useunpack.com). Guide with a worked example for each question: [useunpack.com/blog/claude-skill-for-presentations](https://www.useunpack.com/blog/claude-skill-for-presentations)
